@@ -1,0 +1,11 @@
+project: savantenvs/licode
+target: rtp_payload_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtp_payload_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/rtp_payload_fuzzer
+    libfuzzer: true
+    timeout: 5

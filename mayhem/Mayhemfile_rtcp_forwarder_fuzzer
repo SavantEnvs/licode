@@ -1,0 +1,11 @@
+project: savantenvs/licode
+target: rtcp_forwarder_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rtcp_forwarder_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/build/mayhem/bin/rtcp_forwarder_fuzzer
+    libfuzzer: true
+    timeout: 5
